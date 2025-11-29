@@ -11,142 +11,311 @@ export interface Article {
 }
 
 const MOCK_ARTICLES: Article[] = [
+  // World News (देश/विदेश)
   {
     id: "1",
-    title: "Global Summit Addresses Climate Change Crisis",
-    summary: "World leaders gather to discuss urgent measures to combat global warming and reduce carbon emissions.",
-    content: "World leaders from over 100 countries have gathered in Geneva for a critical summit on climate change. The agenda focuses on accelerating the transition to renewable energy, protecting biodiversity, and providing financial aid to developing nations most affected by climate disasters. 'The time for action is now,' stated the UN Secretary-General. The summit aims to produce a binding agreement to limit global temperature rise to 1.5 degrees Celsius.",
+    title: "जलवायु परिवर्तन संकट पर वैश्विक शिखर सम्मेलन",
+    summary: "विश्व नेता ग्लोबल वार्मिंग से निपटने और कार्बन उत्सर्जन कम करने पर तत्काल उपायों पर चर्चा के लिए एकत्रित हुए।",
+    content: "100 से अधिक देशों के विश्व नेता जलवायु परिवर्तन पर एक महत्वपूर्ण शिखर सम्मेलन के लिए जिनेवा में एकत्रित हुए हैं। एजेंडा में नवीकरणीय ऊर्जा में संक्रमण को तेज करना, जैव विविधता की रक्षा करना और जलवायु आपदाओं से सबसे अधिक प्रभावित विकासशील देशों को वित्तीय सहायता प्रदान करना शामिल है। संयुक्त राष्ट्र महासचिव ने कहा, 'कार्रवाई का समय अब है।' शिखर सम्मेलन का लक्ष्य वैश्विक तापमान वृद्धि को 1.5 डिग्री सेल्सियस तक सीमित करने के लिए एक बाध्यकारी समझौता तैयार करना है।",
     imageUrl: "/climate-change.jpg",
     category: "World",
     publishedAt: "2025-11-25T10:00:00Z",
-    author: "Sarah Jenkins",
-    source: "Global News Wire"
+    author: "सारा जेन्किंस",
+    source: "ग्लोबल न्यूज़ वायर"
   },
   {
     id: "2",
-    title: "Tech Giant Unveils Revolutionary AI Assistant",
-    summary: "A leading tech company has launched a new AI assistant capable of complex reasoning and creative tasks.",
-    content: "In a highly anticipated event, TechCorp revealed 'Nexus', their latest artificial intelligence model. Nexus promises to revolutionize how we interact with technology, offering capabilities ranging from advanced coding assistance to creative writing and real-time translation. Experts are calling it a significant leap forward in the field of generative AI. The company plans to integrate Nexus into all its consumer products by next year.",
-    imageUrl: "/aitech2.jpeg",
-    category: "Technology",
-    publishedAt: "2025-11-26T09:30:00Z",
-    author: "David Chen",
-    source: "TechDaily"
+    title: "अंतर्राष्ट्रीय व्यापार समझौते पर हस्ताक्षर",
+    summary: "प्रमुख अर्थव्यवस्थाओं ने वैश्विक व्यापार को बढ़ावा देने के लिए व्यापक व्यापार सौदे को अंतिम रूप दिया।",
+    content: "15 देशों के प्रतिनिधियों ने टैरिफ कम करने और सीमा शुल्क प्रक्रियाओं को सुव्यवस्थित करने के उद्देश्य से एक ऐतिहासिक व्यापार समझौते पर हस्ताक्षर किए हैं। उम्मीद है कि यह सौदा अगले पांच वर्षों में व्यापार की मात्रा में 20% की वृद्धि करेगा।",
+    imageUrl: "/info1.jpeg",
+    category: "World",
+    publishedAt: "2025-11-26T08:00:00Z",
+    author: "जॉन स्मिथ",
+    source: "इंटरनेशनल टाइम्स"
   },
   {
     id: "3",
-    title: "Local Team Wins Championship in Thrilling Final",
-    summary: "The city's beloved underdog team secured a historic victory in the national championship last night.",
-    content: "It was a night to remember as the City Hawks defeated the reigning champions, the Titans, in a nail-biting final match. The game went into overtime, with the Hawks scoring the winning point in the final seconds. Fans flooded the streets in celebration, marking the team's first national title in over two decades. The coach praised the team's resilience and dedication throughout the season.",
-    imageUrl: "/local3.avif",
-    category: "Sports",
-    publishedAt: "2025-11-24T20:15:00Z",
-    author: "Mike Ross",
-    source: "Sports Central"
+    title: "पूर्वी यूरोप में कूटनीतिक तनाव बढ़ा",
+    summary: "सीमा विवादों के कारण क्षेत्र में सैन्य उपस्थिति बढ़ गई है।",
+    content: "तनाव तब बढ़ गया जब पड़ोसी देशों ने विवादित क्षेत्रों के पास अतिरिक्त सैनिक तैनात कर दिए। आगे बढ़ोतरी को रोकने के लिए अंतर्राष्ट्रीय मध्यस्थ तत्काल वार्ता की मांग कर रहे हैं।",
+    imageUrl: "/climate-change.jpg",
+    category: "World",
+    publishedAt: "2025-11-24T14:30:00Z",
+    author: "मारिया कोवाल्स्की",
+    source: "वर्ल्ड रिपोर्ट"
   },
+
+  // Technology (गैजेट्स/तकनीक)
   {
     id: "4",
-    title: "Stock Markets Hit Record Highs Amid Economic Optimism",
-    summary: "Global stock markets rallied today, reaching new all-time highs driven by positive economic data.",
-    content: "Investors are celebrating as major indices hit record highs today. The surge is attributed to better-than-expected employment numbers and easing inflation rates. Analysts predict this bullish trend could continue into the next quarter, although some caution against potential market corrections. Tech and energy sectors led the gains, showing robust growth.",
-    imageUrl: "/stock1.webp",
-    category: "Business",
-    publishedAt: "2025-11-26T14:00:00Z",
-    author: "Jennifer Wu",
-    source: "Financial Times"
+    title: "टेक दिग्गज ने क्रांतिकारी AI सहायक लॉन्च किया",
+    summary: "एक प्रमुख टेक कंपनी ने एक नया AI सहायक लॉन्च किया है जो जटिल तर्क और रचनात्मक कार्यों में सक्षम है।",
+    content: "एक अत्यधिक प्रतीक्षित कार्यक्रम में, टेककॉर्प ने 'नेक्सस' को प्रकट किया, उनका नवीनतम कृत्रिम बुद्धिमत्ता मॉडल। नेक्सस प्रौद्योगिकी के साथ हमारी बातचीत में क्रांति लाने का वादा करता है, जो उन्नत कोडिंग सहायता से लेकर रचनात्मक लेखन और रीयल-टाइम अनुवाद तक की क्षमताएं प्रदान करता है। विशेषज्ञ इसे जेनरेटिव एआई के क्षेत्र में एक महत्वपूर्ण छलांग बता रहे हैं। कंपनी अगले साल तक नेक्सस को अपने सभी उपभोक्ता उत्पादों में एकीकृत करने की योजना बना रही है।",
+    imageUrl: "/aitech2.jpeg",
+    category: "Technology",
+    publishedAt: "2025-11-26T09:30:00Z",
+    author: "डेविड चेन",
+    source: "टेकडेली"
   },
   {
     id: "5",
-    title: "New Mars Rover Sends Back Stunning Panorama",
-    summary: "NASA's latest rover has transmitted a breathtaking high-resolution panoramic image of the Martian surface.",
-    content: "The 'Explorer' rover, which landed on Mars last week, has successfully sent back its first high-definition panorama. The image reveals a vast, rocky landscape with towering mountains in the distance, providing scientists with crucial data about the planet's geology. 'This is the clearest view of Mars we've ever seen,' said the mission lead. The rover will now begin its search for signs of ancient microbial life.",
-    imageUrl: "/rs1.avif",
-    category: "Science",
-    publishedAt: "2025-11-23T11:45:00Z",
-    author: "Dr. Alan Grant",
-    source: "Space Today"
-  },
-  {
-    id: "6",
-    title: "Breakthrough Study Links Diet to Longevity",
-    summary: "Researchers have identified specific dietary patterns that significantly increase life expectancy.",
-    content: "A comprehensive study following over 100,000 participants for 30 years has found a strong correlation between a plant-rich diet and increased longevity. The study suggests that reducing processed meat consumption and increasing intake of whole grains, nuts, and vegetables can add up to 10 years to one's life. Nutritionists are hailing this as definitive proof of the power of diet on health.",
-    imageUrl: "/food1.jpeg",
-    category: "Health",
-    publishedAt: "2025-11-25T08:00:00Z",
-    author: "Lisa Ray",
-    source: "Health Weekly"
-  },
-  {
-    id: "7",
-    title: "Government Announces New Infrastructure Plan",
-    summary: "The administration has unveiled a massive infrastructure bill aimed at modernizing transportation and energy grids.",
-    content: "The President announced a $1 trillion infrastructure plan today, promising to rebuild crumbling bridges, expand public transit, and upgrade the national power grid. The plan also includes significant investments in high-speed internet for rural areas. 'This is a once-in-a-generation investment in our country's future,' the President stated. The bill faces a vote in Congress next month.",
-    imageUrl: "/info1.jpeg",
-    category: "Politics",
-    publishedAt: "2025-11-22T15:30:00Z",
-    author: "Robert Stone",
-    source: "Capital News"
-  },
-  {
-    id: "8",
-    title: "Blockbuster Movie Breaks Box Office Records",
-    summary: "The latest superhero film has shattered opening weekend records, grossing over $300 million globally.",
-    content: "Fans flocked to theaters this weekend to see 'The Guardian', the latest installment in the popular superhero franchise. The movie has set a new record for the highest-grossing opening weekend, surpassing previous titleholders. Critics have praised the film's visual effects and emotional depth. A sequel has already been greenlit by the studio.",
-    imageUrl: "/avatar-barbie-and-top-gun-maverick.avif",
-    category: "Entertainment",
-    publishedAt: "2025-11-24T12:00:00Z",
-    author: "Emily Blunt",
-    source: "CinemaScope"
-  },
-  {
-    id: "9",
-    title: "Electric Vehicle Sales Surpass Traditional Cars",
-    summary: "For the first time, electric vehicles have outsold internal combustion engine cars in a major market.",
-    content: "In a historic shift, electric vehicle (EV) sales have surpassed those of traditional gas-powered cars in the Nordic region this quarter. This milestone is attributed to government incentives, improved charging infrastructure, and a wider range of affordable EV models. Industry experts believe this trend will soon spread to other parts of Europe and North America.",
+    title: "इलेक्ट्रिक वाहनों की बिक्री ने पारंपरिक कारों को पीछे छोड़ा",
+    summary: "पहली बार, एक प्रमुख बाजार में इलेक्ट्रिक वाहनों ने आंतरिक दहन इंजन वाली कारों की बिक्री को पीछे छोड़ दिया है।",
+    content: "एक ऐतिहासिक बदलाव में, इस तिमाही नॉर्डिक क्षेत्र में इलेक्ट्रिक वाहन (ईवी) की बिक्री ने पारंपरिक गैस से चलने वाली कारों की बिक्री को पीछे छोड़ दिया है। इस मील के पत्थर को सरकारी प्रोत्साहन, बेहतर चार्जिंग इंफ्रास्ट्रक्चर और किफायती ईवी मॉडलों की व्यापक रेंज के लिए जिम्मेदार ठहराया जा रहा है। उद्योग के विशेषज्ञों का मानना है कि यह प्रवृत्ति जल्द ही यूरोप और उत्तरी अमेरिका के अन्य हिस्सों में फैल जाएगी।",
     imageUrl: "/ev1.avif",
     category: "Technology",
     publishedAt: "2025-11-26T11:00:00Z",
-    author: "Elon T.",
-    source: "AutoTech"
+    author: "एलोन टी.",
+    source: "ऑटोटेक"
+  },
+
+  // Sports (क्रिकेट/खेल)
+  {
+    id: "6",
+    title: "स्थानीय टीम ने रोमांचक फाइनल में चैंपियनशिप जीती",
+    summary: "शहर की प्यारी अंडरडॉग टीम ने कल रात राष्ट्रीय चैंपियनशिप में ऐतिहासिक जीत हासिल की।",
+    content: "यह याद रखने वाली रात थी जब सिटी हॉक्स ने रोमांचक अंतिम मैच में मौजूदा चैंपियन टाइटन्स को हराया। खेल ओवरटाइम में चला गया, जिसमें हॉक्स ने आखिरी सेकंड में जीतने वाला पॉइंट बनाया। प्रशंसकों ने जश्न मनाते हुए सड़कों पर हुजूम उमड़ आया, जो टीम की दो दशकों में पहली राष्ट्रीय उपाधि थी। कोच ने पूरे सीजन में टीम की लचीलापन और समर्पण की सराहना की।",
+    imageUrl: "/local3.avif",
+    category: "Sports",
+    publishedAt: "2025-11-24T20:15:00Z",
+    author: "माइक रॉस",
+    source: "स्पोर्ट्स सेंट्रल"
   },
   {
-    id: "10",
-    title: "Cricket World Cup: India vs Australia Preview",
-    summary: "Anticipation builds as the two cricket giants prepare to face off in the World Cup semi-final.",
-    content: "The stage is set for an epic clash between India and Australia in the Cricket World Cup semi-final. Both teams have been in formidable form throughout the tournament. Fans are expecting a high-scoring match with star players from both sides looking to make their mark. The match will be played at the iconic Melbourne Cricket Ground.",
+    id: "7",
+    title: "क्रिकेट विश्व कप: भारत बनाम ऑस्ट्रेलिया पूर्वावलोकन",
+    summary: "दो क्रिकेट दिग्गजों के वर्ल्ड कप सेमी-फाइनल में आमने-सामने होने की उम्मीद बढ़ रही है।",
+    content: "क्रिकेट विश्व कप सेमी-फाइनल में भारत और ऑस्ट्रेलिया के बीच एक महाकाव्य मुकाबले की तैयारी हो चुकी है। टूर्नामेंट के दौरान दोनों टीमें शानदार फॉर्म में रही हैं। प्रशंसक दोनों तरफ के स्टार खिलाड़ियों के अपनी छाप छोड़ने की उम्मीद के साथ एक हाई-स्कोरिंग मैच की उम्मीद कर रहे हैं। मैच आइकॉनिक मेलबर्न क्रिकेट ग्राउंड पर खेला जाएगा।",
     imageUrl: "/icc1.jpg",
     category: "Sports",
     publishedAt: "2025-11-25T16:00:00Z",
-    author: "Ravi Shastri",
-    source: "CricInfo"
+    author: "रवि शास्त्री",
+    source: "क्रिकइन्फो"
+  },
+
+  // Business (बिजनेस)
+  {
+    id: "8",
+    title: "आर्थिक आशावाद के बीच शेयर बाजार ने रिकॉर्ड ऊंचाई छुई",
+    summary: "सकारात्मक आर्थिक आंकड़ों से प्रेरित होकर आज वैश्विक शेयर बाजारों में तेजी देखी गई, जो नई ऑल-टाइम हाई पर पहुंच गए।",
+    content: "निवेशक जश्न मना रहे हैं क्योंकि प्रमुख सूचकांक आज रिकॉर्ड ऊंचाई पर पहुंच गए। यह उछाल रोजगार के अनुमान से बेहतर आंकड़ों और मुद्रास्फीति दरों में कमी के लिए जिम्मेदार ठहराया जा रहा है। विश्लेषकों का अनुमान है कि यह तेजी का रुख अगली तिमाही तक जारी रह सकता है, हालांकि कुछ संभावित बाजार सुधार के खिलाफ सतर्क हैं। टेक और एनर्जी सेक्टर ने मजबूत वृद्धि दिखाते हुए लाभ की अगुवाई की।",
+    imageUrl: "/stock1.webp",
+    category: "Business",
+    publishedAt: "2025-11-26T14:00:00Z",
+    author: "जेनिफर वू",
+    source: "फाइनेंशियल टाइम्स"
   },
   {
-    id: "11",
-    title: "New Species of Orchid Discovered in Rainforest",
-    summary: "Botanists have identified a rare and beautiful new species of orchid in the Amazon rainforest.",
-    content: "A team of scientists exploring a remote section of the Amazon rainforest has discovered a previously unknown species of orchid. The flower, named 'Orchidea Amazonica', features vibrant purple petals and a unique scent. The discovery highlights the incredible biodiversity of the region and the importance of conservation efforts.",
-    imageUrl: "/leaf1.jpeg",
-    category: "Environment",
-    publishedAt: "2025-11-23T09:00:00Z",
-    author: "Dr. Rose Petal",
-    source: "Nature Journal"
-  },
-  {
-    id: "12",
-    title: "Inflation Rates Drop to 2-Year Low",
-    summary: "Consumer prices have stabilized, with inflation dropping to its lowest level in two years.",
-    content: "Good news for consumers as the latest economic report shows inflation has cooled to 2.5%, the lowest rate in over two years. Lower energy costs and stabilized food prices are the main drivers. The Central Bank has signaled that it may pause interest rate hikes in response to this positive data.",
+    id: "9",
+    title: "मुद्रास्फीति दर दो साल के निचले स्तर पर आई",
+    summary: "उपभोक्ता कीमतों में स्थिरता आई है, मुद्रास्फीति दो साल के निचले स्तर पर पहुंच गई है।",
+    content: "उपभोक्ताओं के लिए अच्छी खबर है क्योंकि नवीनतम आर्थिक रिपोर्ट से पता चलता है कि मुद्रास्फीति ठंडी होकर 2.5% हो गई है, जो दो साल से अधिक समय में सबसे कम दर है। कम ऊर्जा लागत और स्थिर खाद्य कीमतें मुख्य चालक हैं। केंद्रीय बैंक ने इस सकारात्मक डेटा के जवाब में ब्याज दरों में वृद्धि को रोकने का संकेत दिया है।",
     imageUrl: "/inflation.jpg",
     category: "Business",
     publishedAt: "2025-11-26T10:30:00Z",
-    author: "Alan Greenspan",
-    source: "Economy Watch"
+    author: "एलन ग्रीनस्पैन",
+    source: "इकोनॉमी वॉच"
+  },
+
+  // Entertainment (मनोरंजन)
+  {
+    id: "10",
+    title: "ब्लॉकबस्टर फिल्म ने बॉक्स ऑफिस रिकॉर्ड तोड़े",
+    summary: "नवीनतम सुपरहीरो फिल्म ने ओपनिंग वीकेंड रिकॉर्ड तोड़ दिए, वैश्विक स्तर पर $300 मिलियन से अधिक की कमाई की।",
+    content: "प्रशंसक इस वीकेंड लोकप्रिय सुपरहीरो फ्रेंचाइजी की नवीनतम किस्त 'द गार्जियन' देखने के लिए थिएटरों में उमड़ पड़े। फिल्म ने सबसे ज्यादा कमाई वाले ओपनिंग वीकेंड का नया रिकॉर्ड बनाया है, जिसने पिछले रिकॉर्ड धारकों को पीछे छोड़ दिया। आलोचकों ने फिल्म के विजुअल इफेक्ट्स और भावनात्मक गहराई की सराहना की है। स्टूडियो ने पहले ही अगली कड़ी को हरी झंडी दे दी है।",
+    imageUrl: "/avatar-barbie-and-top-gun-maverick.avif",
+    category: "Entertainment",
+    publishedAt: "2025-11-24T12:00:00Z",
+    author: "एमिली ब्लंट",
+    source: "सिनेमास्कोप"
+  },
+
+  // Science & Environment (विज्ञान/पर्यावरण)
+  {
+    id: "11",
+    title: "नए मंगल रोवर ने शानदार पैनोरमा वापस भेजा",
+    summary: "नासा के नवीनतम रोवर ने मंगल ग्रह की सतह की breathtaking हाई-रिज़ॉल्यूशन पैनोरमिक छवि प्रसारित की है।",
+    content: "'एक्सप्लोरर' रोवर, जो पिछले हफ्ते मंगल पर उतरा था, ने सफलतापूर्वक अपना पहला हाई-डेफिनिशन पैनोरमा वापस भेज दिया है। छवि दूरी में ऊंचे पहाड़ों के साथ एक विशाल, चट्टानी परिदृश्य को दर्शाती है, जो वैज्ञानिकों को ग्रह की भूविज्ञान के बारे में महत्वपूर्ण डेटा प्रदान करती है। मिशन लीड ने कहा, 'यह मंगल ग्रह का अब तक का सबसे स्पष्ट दृश्य है।' रोवर अब प्राचीन सूक्ष्म जीवन के संकेतों की खोज शुरू करेगा।",
+    imageUrl: "/rs1.avif",
+    category: "Science",
+    publishedAt: "2025-11-23T11:45:00Z",
+    author: "डॉ. एलन ग्रांट",
+    source: "स्पेस टुडे"
+  },
+  {
+    id: "12",
+    title: "वर्षावन में ऑर्किड की नई प्रजाति की खोज",
+    summary: "वनस्पति विज्ञानियों ने अमेज़न वर्षावन में ऑर्किड की एक दुर्लभ और सुंदर नई प्रजाति की पहचान की है।",
+    content: "अमेज़न वर्षावन के एक दूरस्थ खंड का पता लगाने वाले वैज्ञानिकों की एक टीम ने ऑर्किड की एक पहले से अज्ञात प्रजाति की खोज की है। 'ऑर्किडिया अमेज़ोनिका' नाम के इस फूल में जीवंत बैंगनी पंखुड़ियाँ और एक अनोखी सुगंध है। यह खोज क्षेत्र की अविश्वसनीय जैव विविधता और संरक्षण प्रयासों के महत्व को उजागर करती है।",
+    imageUrl: "/leaf1.jpeg",
+    category: "Environment",
+    publishedAt: "2025-11-23T09:00:00Z",
+    author: "डॉ. रोज पंखुड़ी",
+    source: "नेचर जर्नल"
+  },
+
+  // Health (स्वास्थ्य)
+  {
+    id: "13",
+    title: "सफलता अध्ययन ने आहार को दीर्घायु से जोड़ा",
+    summary: "शोधकर्ताओं ने विशिष्ट आहार पैटर्न की पहचान की है जो जीवन प्रत्याशा को काफी बढ़ाते हैं।",
+    content: "30 वर्षों तक 100,000 से अधिक प्रतिभागियों का पालन करने वाले एक व्यापक अध्ययन में प्लांट-रिच आहार और बढ़ी हुई दीर्घायु के बीच एक मजबूत सहसंबंध पाया गया है। अध्ययन से पता चलता है कि प्रसंस्कृत मांस की खपत को कम करने और साबुत अनाज, नट्स और सब्जियों की मात्रा बढ़ाने से किसी के जीवन में 10 साल तक जोड़ा जा सकता है। पोषण विशेषज्ञ इसे स्वास्थ्य पर आहार की शक्ति के निर्णायक प्रमाण के रूप में बता रहे हैं।",
+    imageUrl: "/food1.jpeg",
+    category: "Health",
+    publishedAt: "2025-11-25T08:00:00Z",
+    author: "लिसा रे",
+    source: "हेल्थ वीकली"
+  },
+
+  // Nation/Politics (राज्य/देश)
+  {
+    id: "14",
+    title: "सरकार ने नई इंफ्रास्ट्रक्चर योजना की घोषणा की",
+    summary: "प्रशासन ने परिवहन और ऊर्जा ग्रिड को आधुनिक बनाने के उद्देश्य से एक बड़े इंफ्रास्ट्रक्चर बिल का अनावरण किया है।",
+    content: "राष्ट्रपति ने आज $1 ट्रिलियन की इंफ्रास्ट्रक्चर योजना की घोषणा की, जिसमें टूटते पुलों के पुनर्निर्माण, सार्वजनिक परिवहन का विस्तार और राष्ट्रीय पावर ग्रिड के उन्नयन का वादा किया गया है। योजना में ग्रामीण क्षेत्रों के लिए हाई-स्पीड इंटरनेट में महत्वपूर्ण निवेश भी शामिल है। राष्ट्रपति ने कहा, 'यह हमारे देश के भविष्य में एक पीढ़ी में एक बार का निवेश है।' बिल अगले महीने संसद में मतदान का सामना करेगा।",
+    imageUrl: "/info1.jpeg",
+    category: "Politics",
+    publishedAt: "2025-11-22T15:30:00Z",
+    author: "रॉबर्ट स्टोन",
+    source: "कैपिटल न्यूज़"
+  },
+
+  // Auto (ऑटो)
+  {
+    id: "15",
+    title: "क्रांतिकारी इलेक्ट्रिक सेडान का अनावरण",
+    summary: "ऑटोमेकर ने 500-मील रेंज वाली किफायती ईवी लॉन्च की।",
+    content: "एक प्रमुख ऑटोमोबाइल निर्माता ने अपनी नवीनतम इलेक्ट्रिक सेडान का खुलासा किया है, जिसमें एक चार्ज में प्रभावशाली 500-मील रेंज है। वाहन को मध्यम वर्ग के परिवारों के लिए इलेक्ट्रिक वाहनों को सुलभ बनाने के लिए प्रतिस्पर्धी मूल्य निर्धारित किया गया है।",
+    imageUrl: "/ev1.avif",
+    category: "Auto",
+    publishedAt: "2025-11-26T10:00:00Z",
+    author: "हेनरी फोर्ड IV",
+    source: "ऑटो वर्ल्ड"
+  },
+
+  // Lifestyle (लाइफस्टाइल)
+  {
+    id: "16",
+    title: "मिनिमलिस्ट लिविंग ट्रेंड ने लोकप्रियता हासिल की",
+    summary: "अधिक लोग सरल जीवन शैली और अव्यवस्था मुक्त स्थानों को अपना रहे हैं।",
+    content: "मिनिमलिस्ट आंदोलन तब तक बढ़ता रहता है जब तक व्यक्ति अनुभवों पर ध्यान केंद्रित करके और संपत्ति कम करके अपने जीवन को सरल बनाने की कोशिश करते हैं। विशेषज्ञों का कहना है कि यह प्रवृत्ति मानसिक स्वास्थ्य और पर्यावरणीय स्थिरता को बढ़ावा देती है।",
+    imageUrl: "/food1.jpeg",
+    category: "Lifestyle",
+    publishedAt: "2025-11-26T08:00:00Z",
+    author: "मैरी कोंडो जूनियर",
+    source: "लाइफ एंड स्टाइल"
+  },
+
+  // Career (करियर)
+  {
+    id: "17",
+    title: "रिमोट वर्क क्रांति जारी है",
+    summary: "कंपनियां स्थायी हाइब्रिड वर्क मॉडल अपना रही हैं।",
+    content: "प्रमुख निगमों ने आधुनिक रोजगार की बदलती प्रकृति को स्वीकार करते हुए दीर्घकालिक रिमोट और हाइब्रिड वर्क नीतियों की घोषणा की। अध्ययन बढ़ी हुई उत्पादकता और कर्मचारी संतुष्टि दिखाते हैं।",
+    imageUrl: "/info1.jpeg",
+    category: "Career",
+    publishedAt: "2025-11-26T09:00:00Z",
+    author: "शेरिल सैंडबर्ग जूनियर",
+    source: "करियर टुडे"
+  },
+
+  // Religion (धर्म)
+  {
+    id: "18",
+    title: "अंतरधार्मिक सद्भाव शिखर सम्मेलन ने एकता को बढ़ावा दिया",
+    summary: "धार्मिक नेता समझ और शांति को बढ़ावा देने के लिए एकत्रित हुए।",
+    content: "विभिन्न धर्मों के नेताओं ने धार्मिक सहिष्णुता और सहयोग को बढ़ावा देने के उद्देश्य से एक अंतरधार्मिक संवाद शिखर सम्मेलन के लिए बुलाया है। इस कार्यक्रम में साझा मूल्यों और सामुदायिक सेवा पर चर्चा हुई।",
+    imageUrl: "/leaf1.jpeg",
+    category: "Religion",
+    publishedAt: "2025-11-24T11:00:00Z",
+    author: "दलाई लामा जूनियर",
+    source: "फेथ टुडे"
+  },
+
+  // Horoscope (राशिफल)
+  {
+    id: "19",
+    title: "ग्रहों की स्थिति ने दुर्लभ ज्योतिषीय घटना बनाई",
+    summary: "ज्योतिषी खगोलीय विन्यास के महत्व पर चर्चा करते हैं।",
+    content: "एक दुर्लभ ग्रहों की स्थिति ने खगोलविदों और ज्योतिषियों का ध्यान समान रूप से आकर्षित किया है। यह घटना, जो कई दशकों में एक बार होती है, विभिन्न ज्योतिषीय परंपराओं में महत्वपूर्ण मानी जाती है।",
+    imageUrl: "/rs1.avif",
+    category: "Horoscope",
+    publishedAt: "2025-11-26T06:00:00Z",
+    author: "नोस्ट्रादमस जूनियर",
+    source: "एस्ट्रोलॉजी टुडे"
+  },
+  {
+    id: "20",
+    title: "साप्ताहिक राशिफल: 25 नवंबर - 1 दिसंबर",
+    summary: "इस सप्ताह सभी राशियों के लिए ज्योतिषीय भविष्यवाणियां।",
+    content: "यह सप्ताह सभी राशियों के लिए विकास और चिंतन के अवसर लेकर आता है। बुध की स्थिति स्पष्ट संचार का सुझाव देती है, जबकि शुक्र रिश्ते निर्माण को प्रोत्साहित करता है। विशिष्ट मार्गदर्शन के लिए अपनी राशि देखें।",
+    imageUrl: "/rs1.avif",
+    category: "Horoscope",
+    publishedAt: "2025-11-25T06:00:00Z",
+    author: "ज्योतिष मास्टर",
+    source: "डेली होरोस्कोप"
+  },
+
+  // Additional articles in Hindi
+  {
+    id: "21",
+    title: "साइबर सुरक्षा खतरे बढ़ रहे हैं",
+    summary: "विशेषज्ञ बढ़ती डिजिटल सुरक्षा चुनौतियों की चेतावनी देते हैं।",
+    content: "साइबर सुरक्षा पेशेवर व्यवसायों और व्यक्तियों को लक्षित परिष्कृत हैकिंग प्रयासों में significant वृद्धि की रिपोर्ट करते हैं। संगठनों से अपनी डिजिटल रक्षा मजबूत करने का आग्रह किया जाता है।",
+    imageUrl: "/aitech2.jpeg",
+    category: "Technology",
+    publishedAt: "2025-11-21T15:00:00Z",
+    author: "एडवर्ड स्नोडेन जूनियर",
+    source: "साइबर सिक्योरिटी वीकली"
+  },
+  {
+    id: "22",
+    title: "फैशन वीक ने स्थायी डिजाइन प्रदर्शित किए",
+    summary: "डिजाइनरों ने पर्यावरण के अनुकूल सामग्री और नैतिक उत्पादन पर जोर दिया।",
+    content: "नवीनतम फैशन वीक में स्थिरता पर केंद्रित संग्रह दिखाए गए, जिसमें डिजाइनरों ने पुनर्नवीनीकरण सामग्री का उपयोग किया और नैतिक विनिर्माण प्रथाओं को बढ़ावा दिया। उद्योग पर्यावरणीय जिम्मेदारी की ओर अपनी बदलाव जारी रखता है।",
+    imageUrl: "/leaf1.jpeg",
+    category: "Lifestyle",
+    publishedAt: "2025-11-20T17:00:00Z",
+    author: "कोको चैनल जूनियर",
+    source: "फैशन फॉरवर्ड"
+  },
+  {
+    id: "23",
+    title: "युवा रोजगार कार्यक्रम देशव्यापी लॉन्च",
+    summary: "सरकार की पहल युवाओं के लिए नौकरी प्रशिक्षण प्रदान करती है।",
+    content: "युवा बेरोजगारी को कम करने के उद्देश्य से एक नए कार्यक्रम की शुरुआत की गई है, जो 18-25 वर्ष की आयु के व्यक्तियों को कौशल प्रशिक्षण और नौकरी प्लेसमेंट सहायता प्रदान करता है। प्रारंभिक परिणाम आशाजनक रोजगार परिणाम दिखाते हैं।",
+    imageUrl: "/info1.jpeg",
+    category: "Career",
+    publishedAt: "2025-11-19T12:00:00Z",
+    author: "रोजगार मंत्री",
+    source: "जॉब्स टुडे"
+  },
+  {
+    id: "24",
+    title: "मैराथन कार्यक्रम ने चैरिटी के लिए धन जुटाया",
+    summary: "अच्छे कारण के लिए वार्षिक रन में हजारों लोगों ने भाग लिया।",
+    content: "शहर की वार्षिक चैरिटी मैराथन ने इस साल रिकॉर्ड भागीदारी देखी, जिसमें 10,000 से अधिक धावकों ने स्थानीय चैरिटी के लिए लाखों रुपये जुटाए। यह कार्यक्रम महत्वपूर्ण सामुदायिक कारणों का समर्थन करते हुए फिटनेस को बढ़ावा देता है।",
+    imageUrl: "/local3.avif",
+    category: "Sports",
+    publishedAt: "2025-11-18T08:00:00Z",
+    author: "रनिंग क्लब",
+    source: "स्पोर्ट्स टुडे"
+  },
+  {
+    id: "25",
+    title: "नई शिक्षा सुधार विधेयक पारित",
+    summary: "संसद ने राष्ट्रीय शिक्षा प्रणाली में व्यापक परिवर्तनों को मंजूरी दी।",
+    content: "महीनों की बहस के बाद, विधायकों ने एक ऐतिहासिक शिक्षा सुधार विधेयक पारित किया है जो पाठ्यक्रमों को आधुनिक बनाएगा, शिक्षक वेतन बढ़ाएगा और देश भर में कक्षाओं में प्रौद्योगिकी तक पहुंच का विस्तार करेगा।",
+    imageUrl: "/info1.jpeg",
+    category: "Nation",
+    publishedAt: "2025-11-25T11:00:00Z",
+    author: "सारा जॉनसन",
+    source: "नेशनल टाइम्स"
   }
 ];
 
 export async function getArticles(category?: string, query?: string): Promise<Article[]> {
-  // Simulate network delay
   await new Promise(resolve => setTimeout(resolve, 500));
 
   let filtered = [...MOCK_ARTICLES];
@@ -154,17 +323,32 @@ export async function getArticles(category?: string, query?: string): Promise<Ar
   if (category) {
     const cat = category.toLowerCase();
     if (cat === "top") {
-      // Return all or a subset for "top"
       return filtered;
     }
 
-    // Handle mapping if necessary, or just direct match
-    // Our mock data uses capitalized categories, let's match loosely
-    filtered = filtered.filter(a =>
-      a.category.toLowerCase() === cat ||
-      (cat === "politics" && a.category === "Politics") || // Example mapping if needed
-      (cat === "nation" && a.category === "Politics") // Map Nation to Politics
-    );
+    filtered = filtered.filter(a => {
+      const articleCat = a.category.toLowerCase();
+      
+      // Category mappings for Hindi navbar
+      if (cat === "state" && (articleCat === "politics" || articleCat === "nation")) return true;
+      if (cat === "nation" && (articleCat === "politics" || articleCat === "nation")) return true;
+      if (cat === "world" && articleCat === "world") return true;
+      if (cat === "cricket" && articleCat === "sports") return true;
+      if (cat === "sports" && articleCat === "sports") return true;
+      if (cat === "entertainment" && articleCat === "entertainment") return true;
+      if (cat === "business" && articleCat === "business") return true;
+      if (cat === "international" && articleCat === "world") return true;
+      if (cat === "religion" && articleCat === "religion") return true;
+      if (cat === "horoscope" && articleCat === "horoscope") return true;
+      if (cat === "lifestyle" && articleCat === "lifestyle") return true;
+      if (cat === "auto" && articleCat === "auto") return true;
+      if (cat === "tech" && articleCat === "technology") return true;
+      if (cat === "career" && articleCat === "career") return true;
+      if (cat === "science" && (articleCat === "science" || articleCat === "environment")) return true;
+      if (cat === "health" && articleCat === "health") return true;
+      
+      return false;
+    });
   }
 
   if (query) {
@@ -186,6 +370,5 @@ export async function getArticleById(id: string): Promise<Article | null> {
 
 export async function getTrendingArticles(): Promise<Article[]> {
   await new Promise(resolve => setTimeout(resolve, 400));
-  // Return first 5 as trending
-  return MOCK_ARTICLES.slice(0, 5);
+  return MOCK_ARTICLES.slice(0, 8);
 }
